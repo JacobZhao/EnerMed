@@ -1,0 +1,46 @@
+{
+  "data_path": "./data/selections/k7_selected_top500.pkl",
+  "total_size": 500,
+  "n_patterns": 7,
+  "llm": {
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen-plus",
+    "temperature": 0.0,
+    "max_tokens": null,
+    "n_samples": 3,
+    "api_key": null,
+    "_api_key_help": "Leave api_key null. Set DASHSCOPE_API_KEY to <YOUR_DASHSCOPE_API_KEY> for DashScope, or OPENAI_API_KEY to <YOUR_PROVIDER_API_KEY> for other endpoints."
+  },
+  "bed": {
+    "candidates": 5,
+    "pool": 10,
+    "min_weight": 0.0,
+    "max_nonzero": 5,
+    "fallback_weights": [0.2, 0.2, 0.2, 0.1, 0.1, 0.1, 0.1]
+  },
+  "knowledge": {
+    "lr": 1,
+    "eps": 0.0003,
+    "update_scale": 100.0
+  },
+  "trainer": {
+    "seed": 42
+  },
+  "model": {
+    "name": "itransformer",
+    "checkpoint_path": "./models/itransformer_pretrained.pth",
+    "finetune_epochs": 5,
+    "finetune_lr": 0.0001,
+    "batch_size": 64,
+    "val_ratio": 0.2
+  },
+  "output": {
+    "radar_path": "./data/plots/final_radar_compare.png",
+    "belief_path": "./data/plots/belief_evolution.png"
+  },
+  "loop": {
+    "max_rounds": 5,
+    "min_rounds": 5,
+    "convergence_patience": 5
+  }
+}
