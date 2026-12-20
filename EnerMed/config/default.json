@@ -8,7 +8,8 @@
     "temperature": 0.0,
     "max_tokens": null,
     "n_samples": 3,
-    "api_key": "sk-ebda95d1e4d843b9a300ffac7b2f0c0d"
+    "api_key": null,
+    "_api_key_help": "Leave api_key null. Set DASHSCOPE_API_KEY to <YOUR_DASHSCOPE_API_KEY> for DashScope, or OPENAI_API_KEY to <YOUR_PROVIDER_API_KEY> for other endpoints."
   },
   "bed": {
     "candidates": 5,
